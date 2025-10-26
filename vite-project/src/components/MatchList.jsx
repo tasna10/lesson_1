@@ -1,0 +1,130 @@
+import React from "react";
+import MatchCard from "./MatchCard";
+
+export const matches = [
+  {
+    id: 1,
+    league: "Premier League",
+    date: "2025-10-15",
+    time: "20:45",
+    stadium: "Emirates Stadium",
+    referee: "Michael Oliver",
+    homeTeam: "Arsenal",
+    awayTeam: "Chelsea",
+    homeScore: 2,
+    awayScore: 1,
+    played: true,
+    attendance: 60218,
+    manOfTheMatch: "Bukayo Saka",
+    stats: { possession: "55%", shots: 14, shotsOnTarget: 6, fouls: 10, yellowCards: 2, redCards: 0 },
+  },
+  {
+    id: 2,
+    league: "La Liga",
+    date: "2025-10-16",
+    time: "22:00",
+    stadium: "Santiago Bernabéu",
+    referee: "Antonio Mateu Lahoz",
+    homeTeam: "Real Madrid",
+    awayTeam: "Barcelona",
+    played: false,
+  },
+  {
+    id: 3,
+    league: "Bundesliga",
+    date: "2025-10-17",
+    time: "18:30",
+    stadium: "Allianz Arena",
+    referee: "Felix Zwayer",
+    homeTeam: "Bayern Munich",
+    awayTeam: "Borussia Dortmund",
+    homeScore: 0,
+    awayScore: 0,
+    played: true,
+    attendance: 75000,
+    manOfTheMatch: "Manuel Neuer",
+    stats: { possession: "61%", shots: 18, shotsOnTarget: 5, fouls: 9, yellowCards: 1, redCards: 0 },
+  },
+  {
+    id: 4,
+    league: "Serie A",
+    date: "2025-10-18",
+    time: "21:45",
+    stadium: "San Siro",
+    referee: "Daniele Orsato",
+    homeTeam: "Inter Milan",
+    awayTeam: "Juventus",
+    played: false,
+  },
+  {
+    id: 5,
+    league: "Ligue 1",
+    date: "2025-10-19",
+    time: "20:00",
+    stadium: "Parc des Princes",
+    referee: "Clément Turpin",
+    homeTeam: "Paris Saint-Germain",
+    awayTeam: "Marseille",
+    homeScore: 3,
+    awayScore: 2,
+    played: true,
+    attendance: 47929,
+    manOfTheMatch: "Kylian Mbappé",
+    stats: { possession: "63%", shots: 19, shotsOnTarget: 9, fouls: 12, yellowCards: 3, redCards: 0 },
+  },
+  {
+    id: 6,
+    league: "Eredivisie",
+    date: "2025-10-20",
+    time: "19:00",
+    stadium: "Johan Cruyff Arena",
+    referee: "Danny Makkelie",
+    homeTeam: "Ajax",
+    awayTeam: "PSV Eindhoven",
+    played: false,
+  },
+  {
+    id: 7,
+    league: "MLS",
+    date: "2025-10-21",
+    time: "23:30",
+    stadium: "DRV PNK Stadium",
+    referee: "Ismail Elfath",
+    homeTeam: "Inter Miami",
+    awayTeam: "LA Galaxy",
+    homeScore: 4,
+    awayScore: 2,
+    played: true,
+    attendance: 21000,
+    manOfTheMatch: "Lionel Messi",
+    stats: { possession: "67%", shots: 22, shotsOnTarget: 10, fouls: 8, yellowCards: 1, redCards: 0 },
+  },
+  {
+    id: 8,
+    league: "Saudi Pro League",
+    date: "2025-10-22",
+    time: "21:00",
+    stadium: "KSU Stadium",
+    referee: "Michael Oliver",
+    homeTeam: "Al Nassr",
+    awayTeam: "Al Hilal",
+    homeScore: 3,
+    awayScore: 1,
+    played: true,
+    attendance: 25000,
+    manOfTheMatch: "Cristiano Ronaldo",
+    stats: { possession: "58%", shots: 16, shotsOnTarget: 7, fouls: 10, yellowCards: 2, redCards: 0 },
+  },
+];
+
+const MatchList = () => {
+  return (
+    <div className="match-list">
+      {matches.map((match) => (
+        <MatchCard key={match.id} match={match} />
+      ))}
+    </div>
+  );
+};
+
+export default MatchList;
